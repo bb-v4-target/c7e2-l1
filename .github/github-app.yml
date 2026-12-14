@@ -1,0 +1,5 @@
+scripts:
+  - name: Setup
+    command: echo "$(date -u +%FT%TZ) setup-ran $(git rev-parse --short HEAD) uid=$(id -u)" >> /tmp/c7e2-l1-setup.txt
+    triggers:
+      - session.create
